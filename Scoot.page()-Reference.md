@@ -133,6 +133,7 @@ The page.**shared**() method returns the entire array/json object?which is it? o
 ```javascript
 
 var ViewModel = function (oPage) {
+    var self = this;
 
     self.page = oPage;
 
@@ -152,6 +153,7 @@ The page.**parentfolder**() method returns the name of the parent folderspec for
 
 ```javascript
 var ViewModel = function (oPage) {
+    var self = this;
 
     self.page = oPage;
     self.aboveme = self.page.parentfolder();
