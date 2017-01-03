@@ -5,7 +5,7 @@
 Introduction
 ------------
 
-When building a Scoot application it is often best to think of each .HTA file (and Scoot.**page**() object there-in) as a controller of one aspect of your application. For instance, you might have a /Pages/ManageUsers.hta for managing user accounts, a /Pages/ManageReports.hta for managing reports and a /Pages/ManageSettings.hta for managing application settings all under one /InventoyApp1.hta root document. After the user starts your application with the InventoyApp1.hta, they can "Manage Users", "Manage Reports" and "Manage Settings".
+When building a Scoot application it is often best to think of each .HTA file (and Scoot.**page**() object there-in) as a controller of one aspect of your application. For instance, you might have a /Pages/**ManageUsers**.hta for managing user accounts, a /Pages/**ManageReports**.hta for managing reports and a /Pages/**ManageSettings**.hta for managing application settings all under one /InventoyApp1.hta root document. 
 
 Initialization
 ------
