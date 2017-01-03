@@ -7,6 +7,24 @@ Introduction
 
 When building a Scoot application it is often best to think of each .HTA file (and Scoot.**page**() object there-in) as a controller of one aspect of your application. For instance, you might have a /Pages/**ManageUsers**.hta for managing user accounts, a /Pages/**ManageReports**.hta for managing reports and a /Pages/**ManageSettings**.hta for managing application settings all under one /InventoyApp1.hta root document. 
 
+The Scoot.**page**() object contains methods for locally scoped and application scoped variables (the ones that cross pages).
+
+Persisting Data
+---------------
+
+Like any desktop application the one you are building with Scoot will need to maintain **page-level** and **application-level** data across pages. Concepts and Methods in the Scoot.**page((() object allow these values to be updated and persisted.
+
+In Scoot there are two basic scopes for persisting data. Either the data is page-specific or the data is application-specific. These will be referred to as page-level or application-level throughout this document and all of the Scoot documentation.
+
+Page-Level Data
+---------------
+link here
+
+Application-Level Data
+----------------------
+
+link here
+
 Initialization
 ------
 
