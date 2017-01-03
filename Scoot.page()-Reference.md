@@ -5,9 +5,9 @@
 Introduction
 ------------
 
-The Scoot.page() object controls all of the **page-level** activity (and some of the application-level activity) in the .HTA file. It provides page-level data management through the page.values collection and application-level data management through the page.shared collection. 
+The Scoot.**page**() object controls all of the **page-level** activity (and some of the application-level activity) in the .HTA file. It provides page-level data management through the page.values collection and application-level data management through the page.shared collection. 
 
-When building a Scoot application it is often best to think of each .HTA file (and Scoot.page() object therein) as a controller of one aspect of your application. For instance, you might have a Pages\ManageUsers.hta for managing user accounts, a Pages\ManageReports.hta for managing reports and a Pages\ManageSettings.hta for managing application settings all under one InventoyApp1.hta root document. So that after the user starts your application with the InventoyApp1.hta, they can "Manage Users", "Manage Reports" and "Manage Settings".
+When building a Scoot application it is often best to think of each .HTA file (and Scoot.**page**() object therein) as a controller of one aspect of your application. For instance, you might have a Pages\ManageUsers.hta for managing user accounts, a Pages\ManageReports.hta for managing reports and a Pages\ManageSettings.hta for managing application settings all under one InventoyApp1.hta root document. So that after the user starts your application with the InventoyApp1.hta, they can "Manage Users", "Manage Reports" and "Manage Settings".
 
 It is the power of Scoot.page() object that allows all this to happen in a simple, en-capsulized and re-usable manner.
 
@@ -89,8 +89,10 @@ var ViewModel = function (oPage) {
     self.doctypes = ko.observableArray([]);
 
     self.Init = function () {
-        self.doctypes(self.page.value("doctypes")); // as soon as the knock out binds, your drop down is populated.
-        self.page.value("selecteddoctype",".pdf"); // set the selecteddoctype to PDF
+        // as soon as the knock out binds, your drop down is populated.
+        self.doctypes(self.page.value("doctypes"));
+        // set the selecteddoctype to PDF 
+        self.page.value("selecteddoctype",".pdf"); 
     }
 }
 
@@ -98,18 +100,43 @@ var ViewModel = function (oPage) {
 
 ```
 
-When something in your application doesn't change that often and the data is not needed in any other page of the your application then that is a good use of page-level data and the Scoot.page.value collection. 
+When something in your application doesn't change that often and the data is not needed in any other page of the your application then that is a good use of **page-level** data and the page.value collection. 
 
-You will almost never write back a page value. It is more likely you want the value you are updating to be made available to the entire application. This implies that you want to use the page.shared collection and not the page. value collection.
+You will almost never write back a page value. It is more likely you want the value you are updating to be made available to the entire application. This implies that you want to use the page.shared collection and not the page.value collection.
 
-**Remember:** Page-level data is good mostly for things on the page that do not change and do not need to be saved and recalled later.
+**Page-level** data is good mainly for things on the page that do not change and do not need to be saved and recalled later.
 
 Values
 ------
 
     page.values()
 
-The page.values() method returns the entire array/json object?which is it? of page-level values from the [pagename].json file for parsing. This is not often the easiest choice. Using a *name* and optionally a *value* allows you to get and set data much faster as shown in the sample usages below. this object is often refereed to via the *self* of the viewmodel.
+The page.values() method returns the entire JSON object of **page-level** values from the [pagename].json file for parsing. If your page is named **ManageUers.hta** this is the **ManageUsers.json** file.
+
+####Sample [pagename].json file
+
+```javascript
+{
+  "items": {
+    "userfoler": "C:\\Users\\[username]\\Documents\\",
+    "username": "SaulWellingood",
+    "downloadfolder": "C:\\Users\\[username]\\Downloads\\",
+    "odbckeys": [
+      "HKEY_LOCAL_MACHINE\\SOFTWARE\\ODBC\\ODBCINST.INI\\SQL Server\\Driver",
+      "HKEY_LOCAL_MACHINE\\SOFTWARE\\ODBC\\ODBCINST.INI\\SQL Server Native Client 11.0\\Driver",
+      "HKEY_LOCAL_MACHINE\\SOFTWARE\\ODBC\\ODBCINST.INI\\SQL Server Native Client 10.0\\Driver",
+      "HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\ODBC\\ODBCINST.INI\\SQL Server\\Driver",
+      "HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\ODBC\\ODBCINST.INI\\SQL Server Native Client 11.0\\Driver",
+      "HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\ODBC\\ODBCINST.INI\\SQL Server Native Client 10.0\\Driver"
+    ]
+  }
+}
+
+```
+
+Note as shown in the file above all of the **page-level** variables must be contained in the the root objects "items" object.
+
+This is not often the easiest choice. Using a *name* and optionally a *value* allows you to get and set data much faster as shown in the sample usages below. this object is often refereed to via the *self* of the viewmodel.
 
 ```javascript
 var allpagevalues = self.page.values(); [test this] // not common
@@ -128,7 +155,9 @@ Shared
 
     page.shared()
 
-The page.**shared**() method returns the entire array/json object?which is it? of application-level values from the _pages_shared.json file in the data folder for parsing. This is not often the easiest choice. Using a *name* and optionally a *value* allows you to get and set data much faster as shown in the sample usages below. this object is often refereed to via the *self* of the viewmodel.
+The page.**shared**() method returns the entire JSON object of application-level values from the _pages_shared.json file in the /data folder for parsing. 
+
+This is not often the easiest choice. Using a *name* and optionally a *value* allows you to get and set data much faster as shown in the sample usages below. this object is often refereed to via the *self* of the viewmodel.
 
 ```javascript
 
