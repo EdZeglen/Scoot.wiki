@@ -3,6 +3,8 @@ Welcome to the Scoot wiki!
 Since Scoot is a small and lightweight library the documentation is stored here in the wiki. There are only a few major objects to be defined. 
 
 * [Scoot.page()](https://github.com/EdZeglen/Scoot/wiki/Scoot.page()-Reference)
+..* page.shared()
+..* page.value()
 * [Scoot.data()](https://github.com/EdZeglen/Scoot/wiki/Scoot.data()-Reference)
 * [Scoot.file()](https://github.com/EdZeglen/Scoot/wiki/Scoot.file()-Reference)
 * [Scoot.folder()](https://github.com/EdZeglen/Scoot/wiki/Scoot.folder()-Reference)
