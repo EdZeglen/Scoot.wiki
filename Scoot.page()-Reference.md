@@ -60,6 +60,13 @@ Include & Load
 
 page.**include**() Includes HTML from other external files and applies it to the DOM Object Ids given. The *url* is relative to the page and the *id* is a known, id specified object somewhere in the DOM.
 
+Load
+----
+
+    page.load(runafterincludesload)
+
+Scoot.page.**load**() loads any **.include()** items you may or may nor have provided. Not every Scoot application will have a header and footer (though most do). The load method makes sure that nothing happens with the page until every **include** you specified has loaded.
+
 ####Sample Use
 
 ```html
@@ -76,13 +83,13 @@ page.**include**() Includes HTML from other external files and applies it to the
 
 ```javascript
 
-    var objPage = Scoot.page("ManagePending", false, "data");
+var objPage = Scoot.page("ManagePending", false, "data");
 
-    // Relative URL to the header2.html file and the name of the div to bind it to.
-    objPage.include("../header/header2.html", "#header");
+// Relative URL to the header2.html file and the name of the div to bind it to.
+objPage.include("../header/header2.html", "#header");
 
-    // Relative URL to the footer1.html file and the name of the div to bind it to.
-    objPage.include("../footer/footer1.html", "#footer");
+// Relative URL to the footer1.html file and the name of the div to bind it to.
+objPage.include("../footer/footer1.html", "#footer");
 
 ...
 function BindToPage() {
@@ -97,9 +104,3 @@ $(document).ready(function () {
 
 ```
 
-Load
-----
-
-    page.load(runafterincludesload)
-
-Scoot.page.**load**() loads any **.include()** items you may or may nor have provided. Not every Scoot application will have a header and footer (though most do). The load method makes sure that nothing happens with the page until every **include** you specified has loaded.
