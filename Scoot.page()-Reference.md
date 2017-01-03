@@ -58,14 +58,11 @@ Include & Load
 
     page.include(url, id)
 
-page.**include**() Includes HTML from other external files and applies it to the DOM Object Ids given. The *url* is relative to the page and the *id* is a known, id specified object somewhere in the DOM.
-
-Load
-----
+The page.**include**() method includes HTML from external files and applies it to the DOM Object Ids given. The *url* is relative to the page and the *id* is a known, id specified object somewhere in the DOM.
 
     page.load(runafterincludesload)
 
-Scoot.page.**load**() loads any **.include()** items you may or may nor have provided. Not every Scoot application will have a header and footer (though most do). The load method makes sure that nothing happens with the page until every **include** you specified has loaded.
+The .page.**load**() method loads any **.include()** items you may or may nor have provided. Not every Scoot application will have a header and footer (though most do). The load method makes sure that nothing happens with the page until every **include** you specified has loaded. The code that follows is a typical scenario where you do not bind the view model until all of the includes have loaded. This is key to ensure that all DOM objects and there Ids area available for binding to.
 
 ####Sample Use
 
@@ -103,4 +100,3 @@ $(document).ready(function () {
 });
 
 ```
-
