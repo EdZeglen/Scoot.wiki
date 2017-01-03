@@ -9,6 +9,8 @@ Since Scoot is a small and lightweight library the documentation is stored here 
 
 Check the sidebar for links.
 
+pending: [mail, odbc, registry.]
+
 Enjoy 
 
 Now... Scoot.
