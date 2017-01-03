@@ -1,6 +1,6 @@
 Welcome to the Scoot wiki!
 
-Since scoot is a small and lightweight library the documentation is stored here in the wiki. There are only a few major objects. 
+Since Scoot is a small and lightweight library the documentation is stored here in the wiki. There are only a few major objects to be defined. 
 
 * [Scoot.page()](https://github.com/EdZeglen/Scoot/wiki/Scoot.page()-Reference)
 * [Scoot.data()](https://github.com/EdZeglen/Scoot/wiki/Scoot.data()-Reference)
