@@ -53,30 +53,14 @@ var ViewModel = function (oPage) {
 }
 ```
 
-Include
--------
+Include & Load
+--------------
 
     page.include(url, id)
 
 page.**include**() Includes HTML from other external files and applies it to the DOM Object Ids given. The *url* is relative to the page and the *id* is a known, id specified object somewhere in the DOM.
 
 ####Sample Use
-
-```javascript
-
-    var objPage = Scoot.page("ManagePending", false, "data");
-
-    objPage.include("../header/header2.html", "#header");
-    objPage.include("../footer/footer1.html", "#footer");
-
-```
-
-Load
-----
-
-    page.load(runafterincludesload)
-
-Scoot.page.**load**() loads any **.include()** items you may or may nor have provided. Not every application has a header and footer (though most do). This makes sure that nothing happens with the page until every **include** you specified has loaded.
 
 ```html
 <div id="header"></div>
@@ -91,12 +75,14 @@ Scoot.page.**load**() loads any **.include()** items you may or may nor have pro
 ```
 
 ```javascript
-...
 
-var objPage = Scoot.page("ManagePending", false, "data");
+    var objPage = Scoot.page("ManagePending", false, "data");
 
-objPage.include("../header/header2.html", "#header"); // applies to a DIV id=header
-objPage.include("../footer/footer1.html", "#footer"); // applies to a DIV id=footer
+    // Relative URL to the header2.html file and the name of the div to bind it to.
+    objPage.include("../header/header2.html", "#header");
+
+    // Relative URL to the footer1.html file and the name of the div to bind it to.
+    objPage.include("../footer/footer1.html", "#footer");
 
 ...
 function BindToPage() {
@@ -108,5 +94,12 @@ function BindToPage() {
 $(document).ready(function () {
     objPage.load(BindToPage);
 });
-...
+
 ```
+
+Load
+----
+
+    page.load(runafterincludesload)
+
+Scoot.page.**load**() loads any **.include()** items you may or may nor have provided. Not every Scoot application will have a header and footer (though most do). The load method makes sure that nothing happens with the page until every **include** you specified has loaded.
