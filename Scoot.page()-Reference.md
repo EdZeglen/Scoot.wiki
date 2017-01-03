@@ -42,9 +42,7 @@ The Scoot.**page**() object contains methods for locally scoped and application 
 Persisting Data
 ---------------
 
-Like any desktop application the one you are building with Scoot will need to maintain **page-level** and **application-level** data across pages. Concepts and Methods in the Scoot.**page((() object allow these values to be updated and persisted.
-
-In Scoot there are two basic scopes for persisting data. Either the data is page-specific or the data is application-specific. These will be referred to as page-level or application-level throughout this document and all of the Scoot documentation.
+Like any application the one you are building with Scoot will need to maintain **page-level** and **application-level** data across pages. In Scoot there are two basic scopes for persisting data. Either the data is page-specific or the data is application-specific. These will be referred to as **page-level** or **application-level** throughout this document (and *all* of the Scoot documentation).
 
 Page-Level Data
 ---------------
