@@ -15,7 +15,7 @@ Since Scoot is a small and lightweight library the documentation is stored here 
 Check the sidebar for links.
 
 * Extras
-  * Scoot-Mail (pending)
+  * [Scoot-Mail](https://github.com/EdZeglen/Scoot/wiki/Scoot-Mail-Reference)
   * Scoot-ODBC (pending)
   * Scoot-Registry (pending)
 
