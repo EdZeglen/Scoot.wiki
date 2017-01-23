@@ -18,8 +18,9 @@ var filespec = "c:\\users\\[username]\\myfile.json";
 var myjson = Scoot.file().load(filespec); // just get the file text.
 var jsonobj = JSON.parse(myjson);
 
-var entitytypes = [];
-Scoot.file().load(filespec, entitytype,';'); // split on ; and load the array with data
+var filelines = [];
+// split on \r\n (crlf) and load the array with lines from the file.
+Scoot.file().load(filespec, filelines,'\r\n'); 
 ```
 
 Rename
@@ -74,9 +75,14 @@ Scoot.file().**save**() saves the *text* to the provided *filespec*.
 
 ####Sample Usage
 ```javascript
+// saving a line of text to a file
 var filespec = "c:\\users\\[username]\\myfile.txt";
 var mytext = "this is a new text file";
-Scoot.file().save(filespec , mytext);
+Scoot.file().save(filespec, mytext);
+
+// saving an object as JSON to a .json file.
+filespec = "c:\\users\\[username]\\myfile.json";
+Scoot.file().save(filespec, JSON.stringify(myobj));
 ```
 
 Shell
