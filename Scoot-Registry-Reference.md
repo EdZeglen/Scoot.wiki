@@ -14,9 +14,9 @@ This was created to work in conjunction with the **Scoot.odbc** object but can w
 GetKey
 ------
 
-    Scoot.registry().getkey(path, default)
+    Scoot.registry.getkey(path, default)
 
-Scoot.registry().**getkey**() is used to retrieve registry key values from the local system.
+Scoot.registry.**getkey**() is used to retrieve registry key values from the local system.
 
 ####Sample Usage
 ```javascript
@@ -28,9 +28,9 @@ Scoot.registry().**getkey**() is used to retrieve registry key values from the l
 KeyExists
 ---------
 
-    Scoot.registry().keyexists(path, default)
+    Scoot.registry.keyexists(path, default)
 
-Scoot.registry().**keyexists**() is used to determine if a registry key exists.
+Scoot.registry.**keyexists**() is used to determine if a registry key exists.
 
 ####Sample Usage
 ```javascript
