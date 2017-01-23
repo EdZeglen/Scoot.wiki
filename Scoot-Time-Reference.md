@@ -28,7 +28,7 @@ Diff
 
     Scoot.time.diff(start, end)
 
-Scoot.time.**diff**() is used to determine the interval between the two times provided (*start* and *end*). Note start and end are **times** only without any date. For example *start* can be "7:15AM" and *end* can be "12:30PM" and the difference will be 5:15 (as hh = 5 and mm = 25 and ss = 0 and msec = 00). If you divide the mm of 15 (mm / 60) you can get 5.15 hours using quarter hour time intervals. 
+Scoot.time.**diff**() is used to determine the interval between the two times provided (*start* and *end*). Note start and end are **times** only without any date. For example *start* can be "7:15AM" and *end* can be "12:30PM" and the difference will be 5:25 (as hh = 5 and mm = 25 and ss = 0 and msec = 00). If you divide the mm of 15 (mm / 60) you can get 5.15 hours using quarter hour time intervals. 
 
 ####Sample Usage
 ```javascript
