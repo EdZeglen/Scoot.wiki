@@ -38,8 +38,8 @@ Scoot.time.**diff**() is used to determine the interval between the two times pr
 var starttime = "7:00 am";
 var endtime = "9:30 am";
 
-var st = Scoot.time.parse(entry.starttime);
-var en = Scoot.time.parse(entry.endtime);
+var st = Scoot.time.parse(starttime);
+var en = Scoot.time.parse(endtime);
 
 var ho = Scoot.time.diff(st, en);
 var hoursFloat = ho.hh + (ho.mm / 60);
