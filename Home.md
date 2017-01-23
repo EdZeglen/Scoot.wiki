@@ -18,7 +18,7 @@ Check the sidebar for links.
   * [Scoot-Mail](https://github.com/EdZeglen/Scoot/wiki/Scoot-Mail-Reference)
   * Scoot-time (pending)
   * Scoot-ODBC (pending)
-  * Scoot-Registry (pending)
+  * [Scoot-Registry](https://github.com/EdZeglen/Scoot/wiki/Scoot-Registry-Reference)
 
 Enjoy 
 
